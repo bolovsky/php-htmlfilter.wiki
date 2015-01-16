@@ -1,5 +1,3 @@
-# Basic Usage #
-
 php-html has a set of predefined tags allowed. if you wish to just keep that same set, just:
 
 ```php
