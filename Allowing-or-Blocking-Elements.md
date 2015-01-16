@@ -1,6 +1,6 @@
 ## Available since version 0.1.0 ##
 php-htmlfilter removes not allowed elements. Only &lt;script&gt; is not allowed by default.
-The usage of this filter may be done by either passing the pertaining configuration into the [__construct()] (#Using Constructor) or by using [Parser::configureElements($elements)] (#Using configureElements) method
+The usage of this filter may be done by either passing the pertaining configuration into the [__construct()] (#using-constructor) or by using [Parser::configureElements($elements)] (#using-configureElements) method
 
 ##Using Constructor##
 ```php
